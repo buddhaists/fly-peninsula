@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>飛越半島：永續旅遊升級｜屏東 3D 地景導覽</title>
+<meta name="description" content="以真實高程建成的 3D 地景，飛越車城、牡丹、滿州、恆春與小琉球，認識落山風、海龜棲地與低碳減塑旅行。">
+<meta name="theme-color" content="#0b2a33">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="飛越半島">
+<meta property="og:title" content="飛越半島：永續旅遊升級">
+<meta property="og:description" content="恆春半島與小琉球的 3D 永續旅遊導覽">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/Tone.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body class="loading">
+<canvas id="scene" tabindex="0" aria-label="3D 地景。拖曳旋轉，滾輪或雙指縮放，方向鍵移動。"></canvas>
+<div id="marks"></div>
+
+<header id="top">
+  <h1>飛越半島<span>永續旅遊升級</span></h1>
+  <nav id="inst" aria-label="ESG 儀表板">
+    <button data-open="wind"><svg id="h-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 18-7-4-7 4z"/></svg><b id="h-wind">–</b><small id="h-dir">落山風</small></button>
+    <button data-open="tide"><b id="h-tide">–</b><small id="h-tide2">海龜</small></button>
+    <button data-open="carbon"><b id="h-co2">–</b><small id="h-co22">減碳</small></button>
+    <button data-open="plastic"><b id="h-pl">–</b><small id="h-pl2">減塑</small></button>
+    <button data-open="learn" class="txt">學習護照</button>
+    <button id="snd" class="txt" aria-pressed="false">環境音</button>
+  </nav>
+</header>
+
+<nav id="rail" aria-label="區域快速傳送"></nav>
+<section id="info" aria-label="場景資訊"><strong id="i-name"></strong><p id="i-theme"></p><small id="i-geo"></small></section>
+
+<footer id="dock">
+  <p id="sub" aria-live="polite"></p>
+  <div id="prog" aria-hidden="true"><i></i></div>
+  <div class="row">
+    <div class="seg" role="group" aria-label="瀏覽模式"><button id="m-tour" aria-pressed="false">自動導覽</button><button id="m-free" aria-pressed="true">自由探索</button></div>
+    <div class="play"><button id="prev" aria-label="上一站">上一站</button><button id="pp">播放</button><button id="next" aria-label="下一站">下一站</button></div>
+    <label class="glide"><span>飛越航線</span><input id="glide" type="range" min="0" max="1000" value="0" aria-label="沿半島至小琉球航線滑行"></label>
+    <label class="glide sun"><span>日照 <output id="sun-o"></output></span><input id="sun" type="range" min="6" max="18" step=".1" value="15.4" aria-label="日照時刻"></label>
+    <button id="home">回到全景</button><button id="help">說明</button>
+  </div>
+</footer>
+
+<aside id="panel" aria-label="ESG 永續旅遊儀表板"><div class="phead"><div id="tabs" role="tablist"></div><button id="pclose" aria-label="關閉儀表板">關閉</button></div><div id="pbody" role="tabpanel" tabindex="0"></div></aside>
+
+<dialog id="dlg" aria-labelledby="d-name"></dialog>
+<div id="toast" role="status"></div>
+
+<div id="intro">
+  <div class="ibox">
+    <p class="kick">屏東　2026</p>
+    <h2>飛越半島</h2>
+    <p class="isub">從落山風吹過的恆春半島，到海龜棲息的小琉球。用一趟低碳、減塑的旅程，認識永續旅遊。</p>
+    <div class="ibtn"><button id="go-tour" disabled>開始語音導覽</button><button id="go-free" disabled>自由探索</button></div>
+    <div id="load"><i></i></div><p id="ltext">正在載入地形…</p>
+  </div>
+</div>
+<noscript>本網站需要 JavaScript 與 WebGL 才能顯示 3D 地景。</noscript>
+</body>
+</html>
