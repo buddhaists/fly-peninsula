@@ -188,7 +188,7 @@ python -m http.server 8123
 │  ├─ height.bin         高程資料
 │  ├─ albedo.jpg         地表影像
 │  └─ icons/             應用程式圖示
-├─ vendor/               Three.js、GSAP、Tone.js
+├─ vendor/               Three.js、GSAP、Tone.js 與授權聲明
 └─ tools/bake_terrain.py 重新產生地形的工具（一般不需要）
 ```
 
@@ -248,7 +248,9 @@ python -m http.server 8123
 - 地形：[AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen，含 SRTM 等公開資料）
 - 影像：[Sentinel-2 cloudless](https://s2maps.eu) by EOX IT Services GmbH，含修改後的 Copernicus Sentinel 資料 2016、2017，CC BY 4.0
 - 氣象與海象：[Open-Meteo](https://open-meteo.com)，CC BY 4.0，免費服務限非商業用途
-- [Three.js](https://threejs.org)、[Tone.js](https://tonejs.github.io)：MIT；[GSAP](https://gsap.com/standard-license)：GSAP Standard License
+- [Three.js](https://threejs.org) 0.180.0（含 OrbitControls、BufferGeometryUtils）：MIT，[授權全文](vendor/three.LICENSE-MIT.txt)
+- [Tone.js](https://tonejs.github.io) 15.1.22：MIT，[授權全文](vendor/Tone.js.LICENSE-MIT.md)
+- [GSAP](https://gsap.com)：[GSAP Standard License](https://gsap.com/standard-license)
 
 請保留網站「說明」視窗與本文件中的來源標示。
 
