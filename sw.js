@@ -1,5 +1,5 @@
 // 離線快取。更新網站內容時，請修改 VERSION 讓使用者取得新版
-const VERSION = 'v1.0.0', CACHE = 'fly-peninsula-' + VERSION;
+const VERSION = 'v1.0.1', CACHE = 'fly-peninsula-' + VERSION;
 const FILES = ['./', 'index.html', 'manifest.json', 'css/style.css',
   ...['main', 'world', 'kit', 'scenery', 'actors', 'data', 'panels', 'audio', 'voice', 'live'].map(f => `js/${f}.js`),
   ...['three.module.min.js', 'three.core.min.js', 'OrbitControls.js', 'BufferGeometryUtils.js', 'gsap.min.js', 'Tone.js'].map(f => `vendor/${f}`),
