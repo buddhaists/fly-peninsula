@@ -16,6 +16,7 @@
 6. [檔案架構](#檔案架構)
 7. [修改內容](#修改內容)
 8. [資料來源與使用限制](#資料來源與使用限制)
+9. [授權](#授權)
 
 ## 主要功能
 
@@ -145,7 +146,7 @@ git push -u origin main
 
 ### 更新網站
 
-修改檔案後，請把 `sw.js` 第二行的 `v1.0.0` 改成新版本號，例如 `v1.0.1`，再一起上傳。這樣使用者的離線快取才會全部換成新版。
+修改檔案後，請把 `sw.js` 第二行的版本號加一，例如 `v1.0.1` 改成 `v1.0.2`，再一起上傳。這樣使用者的離線快取才會全部換成新版。
 
 ### 安裝成應用程式
 
@@ -170,6 +171,7 @@ python -m http.server 8123
 ├─ sw.js                 Service Worker 與離線快取
 ├─ .nojekyll
 ├─ README.md
+├─ LICENSE               CC BY-NC-ND 4.0 授權全文
 ├─ css/style.css         版面、RWD
 ├─ js/
 │  ├─ main.js            啟動、鏡頭、導覽流程、互動
@@ -239,7 +241,9 @@ python -m http.server 8123
 
 學習紀錄只存在使用者的瀏覽器。網站會連線到 Open-Meteo 取得海口港與小琉球的氣象資料，不會傳送使用者的名字或學習紀錄。
 
-### 授權標示
+### 第三方授權標示
+
+以下項目不在本網站的 CC BY-NC-ND 4.0 授權範圍，依各自的條款：
 
 - 地形：[AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen，含 SRTM 等公開資料）
 - 影像：[Sentinel-2 cloudless](https://s2maps.eu) by EOX IT Services GmbH，含修改後的 Copernicus Sentinel 資料 2016、2017，CC BY 4.0
@@ -247,3 +251,19 @@ python -m http.server 8123
 - [Three.js](https://threejs.org)、[Tone.js](https://tonejs.github.io)：MIT；[GSAP](https://gsap.com/standard-license)：GSAP Standard License
 
 請保留網站「說明」視窗與本文件中的來源標示。
+
+## 授權
+
+© 2026 David Kao
+
+除下列例外，本網站（程式、文字、3D 場景設計與圖示）採用 [創用 CC 姓名標示─非商業性─禁止改作 4.0 國際授權條款（CC BY-NC-ND 4.0）](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant)，全文見 [LICENSE](LICENSE)。
+
+- **姓名標示**：使用時須標示「David Kao」，並附上授權條款連結。
+- **非商業性**：可以重製、散布、傳輸，但不得為商業目的使用。
+- **禁止改作**：不得散布修改後的版本。
+
+建議標示方式：
+
+> 「飛越半島：永續旅遊升級」，David Kao，<https://buddhaists.github.io/fly-peninsula/>，採 CC BY-NC-ND 4.0 授權。
+
+**例外**：`vendor/` 內的第三方函式庫，以及地形、衛星影像、氣象等外部資料，仍依[第三方授權標示](#第三方授權標示)所列的條款。
